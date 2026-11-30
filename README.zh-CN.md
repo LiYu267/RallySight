@@ -2,7 +2,7 @@
 
 RallySight 是一个**机器人气垫球项目**。两台机械臂在同一张仿真球桌上来回击球。我们研究的是一个具体问题：球还在对面、对手还没挥拍时，我方能不能从球和对手的运动中判断来球路线，先把球拍移到该去的位置？
 
-[English project page](README.md) · [项目海报](assets/rallysight-poster.png) · [评测协议](docs/research.md)
+[English project page](README.md) · [项目海报](assets/rallysight-poster.png) · [评测协议](docs/research.md) · [权重下载](docs/weights.md)
 
 | 同一发球 4100，12 秒 | 有效交替回球 | 最长连续主动回球 | 录像 |
 |---|---:|---:|---|
@@ -24,4 +24,4 @@ RallySight 是一个**机器人气垫球项目**。两台机械臂在同一张�
 
 这个项目把挥拍策略固定下来，只对照对手触球前的摆位。这样可以分别回答两件事：预测是否让球拍更早到位，以及机器人为此多走了多少冤枉路。三场开发诊断里，三种方法合计有效回球为 **30、28、37** 次。展示版本使用监督学习，运行不依赖 PPO。
 
-仓库包含[核心代码](src/opponent_anticipation.py)和[逐帧记录](evidence/)。运行 `python scripts/summarize.py` 可以复算当前结果，完整仿真还需要 [Buaa-WAM](https://github.com/xy211699-arch/Buaa-WAM) 环境和模型权重。
+仓库包含[核心代码](src/opponent_anticipation.py)和[逐帧记录](evidence/)。运行 `python scripts/summarize.py` 可以复算当前结果，完整仿真还需要 [Buaa-WAM](https://github.com/xy211699-arch/Buaa-WAM) 环境，以及[已发布的推理权重](docs/weights.md)。

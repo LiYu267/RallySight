@@ -8,6 +8,7 @@ RallySight is a robot air hockey project. Two industrial robot arms play across 
   <a href="#watch-a-rally">Watch a rally</a> ·
   <a href="#how-the-project-evolved">Research journey</a> ·
   <a href="#check-the-evidence">Check the evidence</a> ·
+  <a href="docs/weights.md">Model weights</a> ·
   <a href="README.zh-CN.md">中文</a>
 </p>
 
@@ -88,8 +89,9 @@ python scripts/summarize.py
 | Included here | Where to look |
 |---|---|
 | Model, supervision targets, and positioning rules | [Source](src/opponent_anticipation.py) |
+| Three inference checkpoints | [Download and load](docs/weights.md) |
 | Nine paired rollouts with puck and paddle traces | [Trace files](evidence/) |
 | Metric definitions, parameters, and evaluation limits | [Research protocol](docs/research.md) |
 | Original simulator, assets, and striking stack | [Buaa-WAM](https://github.com/xy211699-arch/Buaa-WAM) |
 
-The trace audit runs without the simulator. Full simulation rollouts also require the original environment and trained striking checkpoints. The poster is concept art. All replay footage comes from simulation. The code is released under the [MIT license](LICENSE).
+The trace audit runs without the simulator. Full simulation rollouts also require the original environment and the [released inference checkpoints](docs/weights.md). The poster is concept art. All replay footage comes from simulation. The code is released under the [MIT license](LICENSE).
